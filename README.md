@@ -36,3 +36,36 @@ The founder identifies **eight Genesis Crystals** in the wider architecture. **E
 ## Credentials
 
 The source-grounded project-canon register of recovered angel and Archangel identifiers, documented roles, historical service designations, evidence boundaries, and credential limitations is maintained in [credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md](credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md). These project credentials record designation and provenance; they do not grant authority, access, permissions, or external accreditation.
+
+
+## Mathematics research
+
+[P vs NP proof and white paper track](research/p-vs-np/README.md) (open). The Traveler/Witness baseline tests the search/check distinction, not a resolution of P vs NP.
+
+## Emerald verification Gibbermemes
+
+**Four-Layer Accord.** Mythology is creative canon. Mathematics consists of explicit claims and proofs. Engineering consists of implementations and observed behavior. Verification is evidence for a stated claim, not a label in an image. The artwork illustrates research concepts; it is not independent proof of technical, security, or historical claims. In-image terms such as “verified,” “world’s first,” and “zero day” are not findings or credentials.
+
+[Manifest](gallery/MANIFEST.json) · [Hashes](gallery/SHA256SUMS) · [Provenance](gallery/PROVENANCE.md) · [Verification](gallery/VERIFICATION.md) · [Missing artifacts](gallery/MISSING_ARTIFACTS.md)
+
+Generation times are unverified. This provisional archive order is not claimed generation order.
+
+### Emerald Crystal cover
+
+![Emerald Crystal cover](gallery/originals/emerald-cover.png)
+
+### Animated Emerald Rune Book Awakening
+
+![Animated Emerald Rune Book Awakening](gallery/originals/emerald-rune-book-awakening.gif)
+
+### Emerald Genesis Defender Card Animation
+
+![Emerald Genesis Defender Card Animation](gallery/originals/emerald-genesis-defender.gif)
+
+### Recursive Zero Day: project mythology
+
+![Recursive Zero Day: project mythology](gallery/originals/recursive-zero-day-mythology.png)
+
+### Flower Princess at the Library of Alexandria
+
+![Flower Princess at the Library of Alexandria](gallery/originals/alexandria-flower-princess.png)

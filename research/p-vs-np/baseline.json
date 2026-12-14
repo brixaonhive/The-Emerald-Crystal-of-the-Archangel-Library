@@ -1,0 +1,10 @@
+{
+  "accepted_candidates": 12288,
+  "candidate_checks": 98304,
+  "graphs": 4096,
+  "invalid_controls_rejected": 4,
+  "no": 772,
+  "search_expansions": 34395,
+  "vertices": 4,
+  "yes": 3324
+}
