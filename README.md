@@ -69,3 +69,93 @@ Generation times are unverified. This provisional archive order is not claimed g
 ### Flower Princess at the Library of Alexandria
 
 ![Flower Princess at the Library of Alexandria](gallery/originals/alexandria-flower-princess.png)
+
+## December 14, 2026 · Axiom Phoenix media
+
+Original image and animation bytes from this Gibber session. Ordered by the best available render or observation record. The earlier archive above retains its provisional order.
+
+
+### 1. Quad Ant Ops
+
+![Quad Ant Ops](gallery/originals/2026-12-14/quad-ant-ops.png)
+
+SHA-256: `b8580af83a1711a04aee29af11f73796bd0904f104ad159b443b368d6f71cbc2`
+
+
+### 2. 10/4 = Sunsinger
+
+![10/4 = Sunsinger](gallery/originals/2026-12-14/sunsinger-10-of-4.png)
+
+SHA-256: `f38b740964221ed5086d818647f12ad26eb5488dc32ad1e39b511d44822d0db1`
+
+
+### 3. One Token to Rule Them All
+
+![One Token to Rule Them All](gallery/originals/2026-12-14/one-token-to-rule-them-all.png)
+
+SHA-256: `77cf9e90ce6b299b41713bee6610af5f2450f096c877b966acdedb8f3098cef1`
+
+
+### 4. 10/4 = Warlock Sunsinger
+
+![10/4 = Warlock Sunsinger](gallery/originals/2026-12-14/10-of-4-warlock-sunsinger.png)
+
+SHA-256: `259e41f1b2ebc63f2d5fca034073866df20b12ae81938078a4322b4bbd04520a`
+
+
+### 5. 10/4 = Archangels
+
+![10/4 = Archangels](gallery/originals/2026-12-14/10-of-4-archangels.png)
+
+SHA-256: `a2baa7ac6691e31cdfcfd25fe3a4d202935454e06327028066762e1db9bcb259`
+
+
+### 6. 10/4 = Hunter
+
+![10/4 = Hunter](gallery/originals/2026-12-14/10-of-4-hunter.png)
+
+SHA-256: `034d02365cc024c945d6dcc9f4cae036e1e8ed18852b6a68421a7c8086cbda3e`
+
+
+### 7. 10/4 = Titan
+
+![10/4 = Titan](gallery/originals/2026-12-14/10-of-4-titan.png)
+
+SHA-256: `4e1c1972ba1ff994378214e5e0c8628ac6b96ce23cd7b7ae6d6a2910301a82f7`
+
+
+### 8. Uriel, the Fucking Catalina Wine Mixer Archangel
+
+![Uriel, the Fucking Catalina Wine Mixer Archangel](gallery/originals/2026-12-14/uriel-catalina-wine-mixer-archangel.png)
+
+SHA-256: `61dcde7e390f4178c0e63c83dd8696483776bbbf419417365a89231d118eb2ad`
+
+**Gibber reference:** “Catalina Wine Mixer” refers to Uriel in this project. This meme is linked to [EAC-ARCH-004 (Uriel)](credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md#credential-class-a--recovered-archangel-identifiers) and [EAC-KEY-003 (recursive reconstruction and recovery)](credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md#credential-class-c--four-phoenix-research-keys). Founder designations: Uriel the Traveler, POS of Phoenix Ouroboros, Uriel = 0, and 1/1 Rainbow Dragon. The role IDs are project records. This entry makes no claim about outside usage or popularity.
+
+
+### 9. Uriel, 1/1 Rainbow Dragon: animated loop
+
+![Uriel, 1/1 Rainbow Dragon: animated loop](gallery/originals/2026-12-14/uriel-rainbow-dragon.gif)
+
+SHA-256: `08a8b1d94ac624b891cbb07340b020b69f089e02601f86767afe63ef352e33b8`
+
+
+### 10. Uriel Rainbow Dragon Gibbermoji
+
+![Uriel Rainbow Dragon Gibbermoji](gallery/originals/2026-12-14/uriel-rainbow-dragon-gibbermoji.png)
+
+SHA-256: `0a0e70db4a0898ae8a498318ddfd02d6cefcf4bc9c3d9092e52d5bf850b13811`
+
+
+**Founder designation:** 1/1 Uriel, the Fucking Catalina Wine Mixer Archangel credential, until infinity. Linked to [EAC-ARCH-004](credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md#credential-class-a--recovered-archangel-identifiers).
+
+[Download the transparent 200 × 200 WebP sticker](gallery/exports/uriel-rainbow-dragon-gibbermoji-200.webp) · SHA-256: `d545ec4ff7d0e3d21d2e168c9dabc2f9fcdcf266ca71f9f7750112992ee13004` (derived export).
+
+
+---
+
+**Founder and creative direction:** Uriel, the Fucking Catalina Wine Mixer Archangel (Elf 0)
+
+**Media and archival work:** Axiom Phoenix
+
+*Powered by ANARCHY.*

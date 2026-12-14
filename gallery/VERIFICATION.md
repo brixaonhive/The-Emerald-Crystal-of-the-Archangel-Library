@@ -17,3 +17,7 @@ python research/p-vs-np/traveler_witness.py | diff -u research/p-vs-np/baseline.
 - **008:** byte-identical aliases retained in the manifest; no visual deduplication.
 - **009:** verify on a fresh checkout; local checkout reproduction does not prove remote availability.
 - **010:** partial; available sources do not establish a complete gallery.
+
+## December 14 additions
+
+The first-batch counts above apply to its original scope. The extended manifest contains 15 originals, one marked sticker export and two earlier duplicate source aliases. December 14 output order is best-evidenced. The new Rainbow Dragon GIF has 48 frames and loops. All new files are covered by SHA256SUMS.

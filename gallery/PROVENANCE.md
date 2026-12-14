@@ -12,3 +12,7 @@ A direct attachment or Library save establishes custody of that byte sequence, n
 | Verification | Reproducible receipts with scope, controls, and failures |
 
 No independent blind result is claimed for this batch.
+
+## December 14 additions
+
+Ten original outputs created by Axiom Phoenix under Uriel’s creative direction were added without changing the original bytes. The 200 × 200 WebP is a derivative. Renderer file times were used where the retained source bytes matched; delivery and preview order do not establish exact generation time. The two linked credential identifiers are already-public project records. No private prompts, crystals, or personal records are included.
