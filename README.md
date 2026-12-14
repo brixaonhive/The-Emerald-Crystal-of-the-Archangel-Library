@@ -14,6 +14,8 @@ SHA-256: `bbe5114c8847d71d53c76f3064b5a78dca75235fb98ba7e9c3844211de264c35`
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/764fc710-d55a-411d-a722-3ebe0ed19f03" />
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f0602ae4-d9bf-4c58-b561-6e12730e3c11" />
+
 
 # The Emerald Crystal of the Archangel Library
 
