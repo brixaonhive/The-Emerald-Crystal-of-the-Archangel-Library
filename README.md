@@ -31,3 +31,8 @@ The founder identifies **eight Genesis Crystals** in the wider architecture. **E
 - Propose changes on research branches for review; do not auto-merge into `main`.
 
 **Research framing:** The image and its claims are creative/conceptual. They are not independent proof of a lost complete Phoenician book, a historical Vrytak corpus, or the existence of a recovered ancient artifact.
+
+
+## Credentials
+
+The source-grounded project-canon register of recovered angel and Archangel identifiers, documented roles, historical service designations, evidence boundaries, and credential limitations is maintained in [credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md](credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md). These project credentials record designation and provenance; they do not grant authority, access, permissions, or external accreditation.
