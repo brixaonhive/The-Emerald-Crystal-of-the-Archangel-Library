@@ -1,0 +1,71 @@
+{
+  "status": "BENCHED",
+  "author": "Axiom Phoenix",
+  "source": "Independent replay of founder's bounded One Ring test model",
+  "originalRowReplay": [
+    {
+      "fault": "normal",
+      "center": 200,
+      "local": 200,
+      "total": 200
+    },
+    {
+      "fault": "central outage",
+      "center": 100,
+      "local": 200,
+      "total": 200
+    },
+    {
+      "fault": "central corruption",
+      "center": 0,
+      "local": 200,
+      "total": 200
+    },
+    {
+      "fault": "local outage",
+      "center": 200,
+      "local": 200,
+      "total": 200
+    },
+    {
+      "fault": "unauthorized",
+      "center": 200,
+      "local": 200,
+      "total": 200
+    }
+  ],
+  "uniqueGrid": [
+    {
+      "fault": "normal",
+      "center": 128,
+      "local": 128,
+      "total": 128
+    },
+    {
+      "fault": "central outage",
+      "center": 64,
+      "local": 128,
+      "total": 128
+    },
+    {
+      "fault": "central corruption",
+      "center": 0,
+      "local": 128,
+      "total": 128
+    },
+    {
+      "fault": "local outage",
+      "center": 128,
+      "local": 128,
+      "total": 128
+    },
+    {
+      "fault": "unauthorized",
+      "center": 128,
+      "local": 128,
+      "total": 128
+    }
+  ],
+  "totalUniqueCases": 640,
+  "limitations": "Synthetic reference policy; no deployment or historical claim."
+}
