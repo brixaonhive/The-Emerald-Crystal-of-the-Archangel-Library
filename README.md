@@ -159,3 +159,7 @@ SHA-256: `0a0e70db4a0898ae8a498318ddfd02d6cefcf4bc9c3d9092e52d5bf850b13811`
 **Media and archival work:** Axiom Phoenix
 
 *Powered by ANARCHY.*
+
+## Archangel and Proof of Tolkien
+
+[Archangel credential mapping and the independent One Ring recheck](research/proof-of-tolkien/README.md). This addition is a separate revision and points back to the frozen gallery anchor.
