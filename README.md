@@ -2,9 +2,13 @@
 
 SHA-256: `bbe5114c8847d71d53c76f3064b5a78dca75235fb98ba7e9c3844211de264c35`
 
-# The Emerald Crystal of the Archangel Library
+# The Emerald Crystal
+
+## The Official Archangel & Anarchist Library
 
 **ANARCHY Emerald Genesis — public release: Emerald only.**
+
+Founded by Brixa, this is the official public library of the ANARCHY project for Archangel, anarchist research, The Book of Gibber, and PHOENIX evidence recovery. Its public scope is limited to authorized Emerald material. Official denotes project designation, not external accreditation.
 
 The Emerald Crystal is a contemporary symbolic and research framework for preserving, comparing, and attempting to recover evidence without treating an attractive reconstruction as an authenticated historical source.
 
