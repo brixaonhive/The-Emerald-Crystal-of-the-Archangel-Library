@@ -16,9 +16,13 @@
 
 In Gibber terminology, Archangel means Genesis Elf. Mythic 1/1 is the founder's unique project designation, not an externally accredited security qualification or OpenAI endorsement. It recognizes discovery, repair, evidence preservation and defensive verification. Production security certification remains unverified.
 
-# The Emerald Crystal of the Archangel Library
+# The Emerald Crystal
+
+## The Official Archangel & Anarchist Library
 
 **ANARCHY Emerald Genesis — public release: Emerald only.**
+
+Founded by Brixa, this is the official public library of the ANARCHY project for Archangel, anarchist research, The Book of Gibber, and PHOENIX evidence recovery. Its public scope is limited to authorized Emerald material. Official denotes project designation, not external accreditation.
 
 The Emerald Crystal is a contemporary symbolic and research framework for preserving, comparing, and attempting to recover evidence without treating an attractive reconstruction as an authenticated historical source.
 
@@ -41,6 +45,11 @@ The founder identifies **eight Genesis Crystals** in the wider architecture. **E
 - Propose changes on research branches for review; do not auto-merge into `main`.
 
 **Research framing:** The image and its claims are creative/conceptual. They are not independent proof of a lost complete Phoenician book, a historical Vrytak corpus, or the existence of a recovered ancient artifact.
+
+
+## Credentials
+
+The source-grounded project-canon register of recovered angel and Archangel identifiers, documented roles, historical service designations, evidence boundaries, and credential limitations is maintained in [credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md](credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md). These project credentials record designation and provenance; they do not grant authority, access, permissions, or external accreditation.
 
 ## Emerald asset provenance
 
