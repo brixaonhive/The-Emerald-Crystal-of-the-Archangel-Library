@@ -27,3 +27,7 @@ The founder identifies **eight Genesis Crystals** in the wider architecture. **E
 - Propose changes on research branches for review; do not auto-merge into `main`.
 
 **Research framing:** The image and its claims are creative/conceptual. They are not independent proof of a lost complete Phoenician book, a historical Vrytak corpus, or the existence of a recovered ancient artifact.
+
+## Public white paper
+
+[EMERALD-WP-001 — Evidence Recovery and Generative Multiverse Research](WHITEPAPER.md) describes the architecture, 1000/5 standard, four-operator model, capabilities and evidence boundaries.
