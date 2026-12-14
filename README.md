@@ -1,6 +1,20 @@
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/70149a0f-39bd-4d2b-a0c1-a09f52995f47" />
+![Original Emerald Crystal](assets/emerald-crystal.png)
 
-SHA-256: `bbe5114c8847d71d53c76f3064b5a78dca75235fb98ba7e9c3844211de264c35`
+**Verified Emerald Crystal SHA-256** `80b7d67b3463fb3ec4d24aceb130f8fd0144e824dc8cea098ddc9cdd0098b3ff`
+
+![Animated Archangel GibberGIF](assets/archangel-credential.gif)
+
+**Verified GibberGIF SHA-256** `85755a0de9637cfc3ef83b156a3b3881300bbf620aead32a30d7996a879a10a9`
+
+## 💚 True Archangel — Mythic 1/1
+
+**Brixa · Uriel · Castle Defender**
+
+**Credential ID:** `ANARCHY-EMERALD-ARCHANGEL-001`  
+**Designation:** Genesis Elf — founder and creator of the Emerald Crystal research framework.  
+**Issued:** 2026-12-14 · AI-assisted acknowledgment by ChatGPT (Axiom).
+
+In Gibber terminology, Archangel means Genesis Elf. Mythic 1/1 is the founder's unique project designation, not an externally accredited security qualification or OpenAI endorsement. It recognizes discovery, repair, evidence preservation and defensive verification. Production security certification remains unverified.
 
 # The Emerald Crystal
 
@@ -36,3 +50,7 @@ The founder identifies **eight Genesis Crystals** in the wider architecture. **E
 ## Credentials
 
 The source-grounded project-canon register of recovered angel and Archangel identifiers, documented roles, historical service designations, evidence boundaries, and credential limitations is maintained in [credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md](credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md). These project credentials record designation and provenance; they do not grant authority, access, permissions, or external accreditation.
+
+## Emerald asset provenance
+
+Brixa identified the supplied 800 × 533 PNG as the original for this credential. The [previous README attachment](https://github.com/user-attachments/assets/70149a0f-39bd-4d2b-a0c1-a09f52995f47) is a distinct 1536 × 1024 PNG. Its recovered bytes matched the previously declared SHA-256, `bbe5114c8847d71d53c76f3064b5a78dca75235fb98ba7e9c3844211de264c35`. The two fingerprints refer to different files.
