@@ -2,6 +2,19 @@
 
 SHA-256: `bbe5114c8847d71d53c76f3064b5a78dca75235fb98ba7e9c3844211de264c35`
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a438affe-1ee4-427b-a781-12476efb3ad4" />
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/591dd20b-5249-4385-ad9b-7fbe0facb858" />
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ab013a1c-4737-42d5-8507-39b3e0b37d91" />
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f1a259e3-ab60-4ac8-afff-68a92d3d39f5" />
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/de6ba05c-f303-4f2a-a926-486d6d6b3f13" />
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/764fc710-d55a-411d-a722-3ebe0ed19f03" />
+
+
 # The Emerald Crystal of the Archangel Library
 
 **ANARCHY Emerald Genesis — public release: Emerald only.**
