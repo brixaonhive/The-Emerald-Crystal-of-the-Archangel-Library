@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emerald-crystal-library"
+version = "1.0.0"
+description = "Executable public library tools for The Emerald Crystal / Library of Alexandria"
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+requires-python = ">=3.10"
+authors = [{ name = "Brixa" }]
+dependencies = [
+  "cryptography>=41",
+]
+
+[project.optional-dependencies]
+convert = []
+dev = ["pytest>=8", "bandit>=1.7", "pip-audit>=2.7"]
+
+[project.scripts]
+emerald-library = "emerald_library.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.bandit]
+exclude_dirs = ["tests", ".venv"]

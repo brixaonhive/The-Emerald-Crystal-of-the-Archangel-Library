@@ -1,0 +1,26 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: docs/RECOVERY.md
+SHA-256: 73312fcb98cf44ca19f24f9290bc5eb3ea2aa70a7a8534d188034eb0e66dc449
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+# Recovered public review-branch material
+
+This assembly keeps every file that was already on `main`. Unique public Emerald files from open or closed review branches were copied into their documented paths so the library can be read and run as one project.
+
+Recovered files:
+
+- `WHITEPAPER.md` from `docs/emerald-whitepaper-001`
+- `protocols/ARCHANGEL_PROTOCOL_NETWORK_001.md` from `docs/archangel-protocol-network-001`
+- `lore/andromeda/URIELS_THRONE_WORLD.md` from `emerald-uriel-throne-world-seal`
+- `research/proof-of-tolkien/README.md` and `one-ring-recheck.json` from `emerald-proof-of-tolkien`
+- `examples/emerald/README.md` and `emerald_demo.py` from `dot/emerald-public-demo`
+- `assets/emerald-crystal.png` from `docs/archangel-credential-001`
+- `docs/recovered/credential-branch-README.md` snapshot from `docs/archangel-credential-001`
+
+The published `README.md` and gallery originals were not replaced. Private repositories and unreleased Genesis Crystal material were not copied.
+
+----- END CONVERTED CONTENT -----

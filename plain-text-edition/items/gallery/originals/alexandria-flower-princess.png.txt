@@ -1,0 +1,35 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: gallery/originals/alexandria-flower-princess.png
+SHA-256: 51fa9b56be399d4e251f3ed50d54ac9376e6f2e80c754f46a30a8683e95d74fa
+CONVERSION: metadata-only
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+FILENAME: alexandria-flower-princess.png
+BYTES: 4264942
+SUFFIX: .png
+FORMAT: png
+WIDTH: 1672
+HEIGHT: 941
+FRAMES: 1
+TITLE: Flower Princess at the Library of Alexandria
+MANIFEST_ID: EMERALD-GALLERY-PHOENIX-001
+
+----- BEGIN CONVERTED CONTENT -----
+No extractable text was recovered by local OCR.
+Description: Flower Princess at the Library of Alexandria
+
+METADATA
+{
+  "bytes": 4264942,
+  "filename": "alexandria-flower-princess.png",
+  "format": "png",
+  "frames": 1,
+  "height": 941,
+  "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+  "suffix": ".png",
+  "title": "Flower Princess at the Library of Alexandria",
+  "width": 1672
+}
+
+----- END CONVERTED CONTENT -----

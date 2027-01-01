@@ -1,0 +1,35 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: gallery/originals/2026-12-14/uriel-rainbow-dragon-gibbermoji.png
+SHA-256: 0a0e70db4a0898ae8a498318ddfd02d6cefcf4bc9c3d9092e52d5bf850b13811
+CONVERSION: metadata-only
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+FILENAME: uriel-rainbow-dragon-gibbermoji.png
+BYTES: 1492319
+SUFFIX: .png
+FORMAT: png
+WIDTH: 1254
+HEIGHT: 1254
+FRAMES: 1
+TITLE: Uriel Rainbow Dragon Gibbermoji
+MANIFEST_ID: EMERALD-GALLERY-PHOENIX-001
+
+----- BEGIN CONVERTED CONTENT -----
+No extractable text was recovered by local OCR.
+Description: Uriel Rainbow Dragon Gibbermoji
+
+METADATA
+{
+  "bytes": 1492319,
+  "filename": "uriel-rainbow-dragon-gibbermoji.png",
+  "format": "png",
+  "frames": 1,
+  "height": 1254,
+  "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+  "suffix": ".png",
+  "title": "Uriel Rainbow Dragon Gibbermoji",
+  "width": 1254
+}
+
+----- END CONVERTED CONTENT -----

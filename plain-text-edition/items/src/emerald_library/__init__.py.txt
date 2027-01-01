@@ -1,0 +1,14 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: src/emerald_library/__init__.py
+SHA-256: 0eb1b304296cc300a4c0ea0c752665a583de4c1a9a0fa1d6351a4b9d60b53d1a
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+"""Emerald Crystal library tools: catalog, verification, and launch helpers."""
+
+__version__ = "1.0.0"
+
+----- END CONVERTED CONTENT -----

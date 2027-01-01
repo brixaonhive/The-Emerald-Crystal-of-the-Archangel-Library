@@ -1,0 +1,21 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: research/p-vs-np/baseline.json
+SHA-256: 3117adec1acbc8e31538fe603f931af182cdef997316b3c7c0b4ef5863fdd2a7
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+{
+  "accepted_candidates": 12288,
+  "candidate_checks": 98304,
+  "graphs": 4096,
+  "invalid_controls_rejected": 4,
+  "no": 772,
+  "search_expansions": 34395,
+  "vertices": 4,
+  "yes": 3324
+}
+
+----- END CONVERTED CONTENT -----

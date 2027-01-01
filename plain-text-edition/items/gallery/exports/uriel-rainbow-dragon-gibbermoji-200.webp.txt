@@ -1,0 +1,35 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: gallery/exports/uriel-rainbow-dragon-gibbermoji-200.webp
+SHA-256: d545ec4ff7d0e3d21d2e168c9dabc2f9fcdcf266ca71f9f7750112992ee13004
+CONVERSION: metadata-only
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+FILENAME: uriel-rainbow-dragon-gibbermoji-200.webp
+BYTES: 51484
+SUFFIX: .webp
+FORMAT: webp
+WIDTH: 200
+HEIGHT: 200
+FRAMES: 1
+TITLE: Derived WebP export
+DERIVED_FROM: gallery/originals/2026-12-14/uriel-rainbow-dragon-gibbermoji.png
+
+----- BEGIN CONVERTED CONTENT -----
+No extractable text was recovered by local OCR.
+Description: Derived WebP export
+
+METADATA
+{
+  "bytes": 51484,
+  "derived_from": "gallery/originals/2026-12-14/uriel-rainbow-dragon-gibbermoji.png",
+  "filename": "uriel-rainbow-dragon-gibbermoji-200.webp",
+  "format": "webp",
+  "frames": 1,
+  "height": 200,
+  "suffix": ".webp",
+  "title": "Derived WebP export",
+  "width": 200
+}
+
+----- END CONVERTED CONTENT -----

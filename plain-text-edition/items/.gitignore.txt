@@ -1,0 +1,26 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: .gitignore
+SHA-256: 0c727053961cdf2c7c418cd171467f15617222646bc8660fe816da7b2ce6445a
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.bandit
+.coverage
+htmlcov/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+*.log
+.DS_Store
+
+----- END CONVERTED CONTENT -----

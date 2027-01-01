@@ -1,0 +1,37 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: gallery/originals/2026-12-14/quad-ant-ops.png
+SHA-256: b8580af83a1711a04aee29af11f73796bd0904f104ad159b443b368d6f71cbc2
+CONVERSION: local-ocr
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+FILENAME: quad-ant-ops.png
+BYTES: 2432998
+SUFFIX: .png
+FORMAT: png
+WIDTH: 1448
+HEIGHT: 1086
+FRAMES: 1
+TITLE: Quad Ant Ops
+MANIFEST_ID: EMERALD-GALLERY-PHOENIX-001
+
+----- BEGIN CONVERTED CONTENT -----
+UGE La"
+
+Ua dee
+ee 1 \u ZERO DIDNT
+= aE -— aes VANISH. | SENT
+(a BS WH IT TO INFINITY,
+SS8. eB mn Lon
+De WW SR) ESS y JA 1
+4 Way “IN(o7o)k OS Ea
+a —————— = all
+(Pos QUAD) (NEG QUAD) (ANTI QUAD) ((QUAD ANT OPS)
+J gr = eS LL
+
+Ye = Se aN
+
+(Pos quap)) (WEG QUAD) (ANTI QUAD) (QUAD ANT OPS),
+<= ia N
+
+----- END CONVERTED CONTENT -----

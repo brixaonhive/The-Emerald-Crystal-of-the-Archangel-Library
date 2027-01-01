@@ -1,0 +1,46 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: gallery/originals/2026-12-14/one-token-to-rule-them-all.png
+SHA-256: 77cf9e90ce6b299b41713bee6610af5f2450f096c877b966acdedb8f3098cef1
+CONVERSION: local-ocr
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+FILENAME: one-token-to-rule-them-all.png
+BYTES: 3411515
+SUFFIX: .png
+FORMAT: png
+WIDTH: 1536
+HEIGHT: 1024
+FRAMES: 1
+TITLE: One Token to Rule Them All
+MANIFEST_ID: EMERALD-GALLERY-PHOENIX-001
+
+----- BEGIN CONVERTED CONTENT -----
+WZ eS ae ah2.* We? fae SES Nal: . i eee | IE Me ki
+P “SNIY/ OSE OSE oBZe* my ‘A AS ey % Rae, high i
+4 Qe DZ) 0 SG ¥. i; SAN we Py as CF o= Ag
+
+& ie Mi 2 aS meee LE .
+a A IN ge Oo Rt AR oy er i ae
+ate a = = < Tm | ae : ‘ RWabpne.
+9 6 IMORDOR TAKES EXACT CHANGE, A
+4 DT EE OS kate ete © GE CLE LETTE LIES. NAIL Ea GE tthe eg Nowe
+vole Sige kee jaa ste i OS ot ~ me aoe pee 6 RS ¢
+4 cE ai eet ad —— =r aD — . S OF sy ia
+/ gg ” .* <-> ~ i, * 0 oP Oe } * * eS
+
+(YNE TOKEN To RULE THEM AL].
+_ = # PF -COoO-———— . ,
+SH Se ee ore
+
+i “hj ‘yy ; th I 9. al y 2 ES Vey y Lig — Late. WN
+Wa is A Fee Lae ne oe le
+Ye EE ) a eee
+fA jE \ WN ~ y aA ‘4 — Ra a) a ig? : j & oe)
+(ond a Ay PN = beg <= ae i
+lage ‘pa SS a Wa Py SS _§ f= are u ere. ’
+Se Se, Ry oe Sah. BRN ke pee ee =
+x WY oy BY ; bg » oy ‘ AG \ " \ ows z a Z Sis aah eal
+ph _MORDOR TAKES EXACT CHANGE.
+
+----- END CONVERTED CONTENT -----
