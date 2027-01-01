@@ -1,7 +1,7 @@
 EMERALD CRYSTAL PLAIN-TEXT EDITION
 Library of Alexandria / Official Archangel & Anarchist Library
 SOURCE: .github/workflows/ci.yml
-SHA-256: 2cc95f2b79c4f306856670ea34d5f7093a8ebc5ddb7744e832855ceebc2bba29
+SHA-256: e95dfd60008b4afb710c830623479a57a98c7ec7537906295176e6b81863ac65
 CONVERSION: utf-8-copy
 LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
 NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
@@ -21,6 +21,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
