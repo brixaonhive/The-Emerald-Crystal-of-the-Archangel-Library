@@ -1,0 +1,735 @@
+{
+  "converter": "plain-text-edition/convert.py",
+  "counts": {
+    "converted": 53,
+    "failed": 0,
+    "items": 53,
+    "omitted": 0
+  },
+  "edition": "plain-text-edition",
+  "flagged_paths": [],
+  "generated_at": "2027-01-01T19:19:53Z",
+  "items": [
+    {
+      "bytes": 1139,
+      "chars": 1139,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/.github/workflows/ci.yml.txt",
+      "sha256": "66309604bbc308df8d5c01f41303f0bc4bac0337d358bb7cbc41b49fc2899e39",
+      "source": ".github/workflows/ci.yml",
+      "status": "converted"
+    },
+    {
+      "bytes": 145,
+      "chars": 145,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/.gitignore.txt",
+      "sha256": "0c727053961cdf2c7c418cd171467f15617222646bc8660fe816da7b2ce6445a",
+      "source": ".gitignore",
+      "status": "converted"
+    },
+    {
+      "bytes": 3436,
+      "chars": 3436,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/ARCHITECTURE.md.txt",
+      "sha256": "e12f63e5b5ed183b0e323da09d73ee05146dcf345940a151bd74c82d94d90423",
+      "source": "ARCHITECTURE.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 1123,
+      "chars": 1123,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/DEPENDENCIES.md.txt",
+      "sha256": "c9f4f581baf74234d51894e34ae5929f5043ed08f007cfb72aacf06824385d92",
+      "source": "DEPENDENCIES.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 34523,
+      "chars": 34523,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/LICENSE.txt",
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+      "source": "LICENSE",
+      "status": "converted"
+    },
+    {
+      "bytes": 9164,
+      "chars": 9135,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/README.md.txt",
+      "sha256": "11dbc8ae21778eb5af0a6a9ccb766631dd203e253993344b6619a3b308361bc2",
+      "source": "README.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 4990,
+      "chars": 4990,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/WHITEPAPER.md.txt",
+      "sha256": "6225d3a96a76e3b197946dc2c2603e8db9e1f41a06fd09b0bf0c7e997fcaa8da",
+      "source": "WHITEPAPER.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 839089,
+      "chars": 1688,
+      "flags": [],
+      "metadata": {
+        "bytes": 839089,
+        "filename": "emerald-crystal.png",
+        "format": "png",
+        "frames": 1,
+        "height": 533,
+        "suffix": ".png",
+        "width": 800
+      },
+      "method": "local-ocr",
+      "output": "items/assets/emerald-crystal.png.txt",
+      "sha256": "80b7d67b3463fb3ec4d24aceb130f8fd0144e824dc8cea098ddc9cdd0098b3ff",
+      "source": "assets/emerald-crystal.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 7348,
+      "chars": 7282,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md.txt",
+      "sha256": "cb7f2cb325208f5de99dd7b5177623954b035318660cf7f374f645168478575a",
+      "source": "credentials/ARCHANGEL_AND_ANGEL_CREDENTIALS.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 992,
+      "chars": 992,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/docs/RECOVERY.md.txt",
+      "sha256": "73312fcb98cf44ca19f24f9290bc5eb3ea2aa70a7a8534d188034eb0e66dc449",
+      "source": "docs/RECOVERY.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 4795,
+      "chars": 4779,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/docs/recovered/credential-branch-README.md.txt",
+      "sha256": "6cf69eba1752f652bfbe32a5c9084eb608ae03c550fa00fa08ac348e4ea46ec5",
+      "source": "docs/recovered/credential-branch-README.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 1018,
+      "chars": 1014,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/examples/emerald/README.md.txt",
+      "sha256": "efe272a69b930ba935889a46554db159599631dbe6e7862b217b7154979398c5",
+      "source": "examples/emerald/README.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 1960,
+      "chars": 1960,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/examples/emerald/emerald_demo.py.txt",
+      "sha256": "15926e16da23ba6581b351702e6349b6052c9f889905a77eeccb9844fe21dce0",
+      "source": "examples/emerald/emerald_demo.py",
+      "status": "converted"
+    },
+    {
+      "bytes": 18247,
+      "chars": 18247,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/gallery/MANIFEST.json.txt",
+      "sha256": "c4fad28de96212f8e3c732a0b18283c56c74d423b4c30d72b04d33f8d365f4c5",
+      "source": "gallery/MANIFEST.json",
+      "status": "converted"
+    },
+    {
+      "bytes": 1132,
+      "chars": 1132,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/gallery/MISSING_ARTIFACTS.md.txt",
+      "sha256": "3df3fd8cdf858e4f13be769d36e2dfb5f684f053ea4503f5cf34661f648613cc",
+      "source": "gallery/MISSING_ARTIFACTS.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 1770,
+      "chars": 1767,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/gallery/PROVENANCE.md.txt",
+      "sha256": "fce33e534bcefb6694957e67a5e2e44c7a3fc9f146dc3a3bd72980269ac0718d",
+      "source": "gallery/PROVENANCE.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 1897,
+      "chars": 1897,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/gallery/SHA256SUMS.txt",
+      "sha256": "683f8208586fa554137ff919410c89d230bd4ff5f73f3bc970084a7c59951157",
+      "source": "gallery/SHA256SUMS",
+      "status": "converted"
+    },
+    {
+      "bytes": 1467,
+      "chars": 1467,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/gallery/VERIFICATION.md.txt",
+      "sha256": "70f2f416c2a7a9e6af141d33dddb4bc8a1c7ccbff1bbae5f995d3920dd0a3d4d",
+      "source": "gallery/VERIFICATION.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 51484,
+      "flags": [],
+      "metadata": {
+        "bytes": 51484,
+        "derived_from": "gallery/originals/2026-12-14/uriel-rainbow-dragon-gibbermoji.png",
+        "filename": "uriel-rainbow-dragon-gibbermoji-200.webp",
+        "format": "webp",
+        "frames": 1,
+        "height": 200,
+        "suffix": ".webp",
+        "title": "Derived WebP export",
+        "width": 200
+      },
+      "method": "metadata-only",
+      "output": "items/gallery/exports/uriel-rainbow-dragon-gibbermoji-200.webp.txt",
+      "reason": "no-extractable-text",
+      "sha256": "d545ec4ff7d0e3d21d2e168c9dabc2f9fcdcf266ca71f9f7750112992ee13004",
+      "source": "gallery/exports/uriel-rainbow-dragon-gibbermoji-200.webp",
+      "status": "converted"
+    },
+    {
+      "bytes": 3463814,
+      "chars": 1132,
+      "flags": [],
+      "metadata": {
+        "bytes": 3463814,
+        "filename": "10-of-4-archangels.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1086,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "10/4 = Archangels",
+        "width": 1448
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/2026-12-14/10-of-4-archangels.png.txt",
+      "sha256": "a2baa7ac6691e31cdfcfd25fe3a4d202935454e06327028066762e1db9bcb259",
+      "source": "gallery/originals/2026-12-14/10-of-4-archangels.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 2931289,
+      "chars": 517,
+      "flags": [],
+      "metadata": {
+        "bytes": 2931289,
+        "filename": "10-of-4-hunter.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1086,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "10/4 = Hunter",
+        "width": 1448
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/2026-12-14/10-of-4-hunter.png.txt",
+      "sha256": "034d02365cc024c945d6dcc9f4cae036e1e8ed18852b6a68421a7c8086cbda3e",
+      "source": "gallery/originals/2026-12-14/10-of-4-hunter.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 3181634,
+      "chars": 683,
+      "flags": [],
+      "metadata": {
+        "bytes": 3181634,
+        "filename": "10-of-4-titan.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1086,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "10/4 = Titan",
+        "width": 1448
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/2026-12-14/10-of-4-titan.png.txt",
+      "sha256": "4e1c1972ba1ff994378214e5e0c8628ac6b96ce23cd7b7ae6d6a2910301a82f7",
+      "source": "gallery/originals/2026-12-14/10-of-4-titan.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 3006052,
+      "chars": 537,
+      "flags": [],
+      "metadata": {
+        "bytes": 3006052,
+        "filename": "10-of-4-warlock-sunsinger.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1086,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "10/4 = Warlock Sunsinger",
+        "width": 1448
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/2026-12-14/10-of-4-warlock-sunsinger.png.txt",
+      "sha256": "259e41f1b2ebc63f2d5fca034073866df20b12ae81938078a4322b4bbd04520a",
+      "source": "gallery/originals/2026-12-14/10-of-4-warlock-sunsinger.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 3411515,
+      "chars": 845,
+      "flags": [],
+      "metadata": {
+        "bytes": 3411515,
+        "filename": "one-token-to-rule-them-all.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1024,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "One Token to Rule Them All",
+        "width": 1536
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/2026-12-14/one-token-to-rule-them-all.png.txt",
+      "sha256": "77cf9e90ce6b299b41713bee6610af5f2450f096c877b966acdedb8f3098cef1",
+      "source": "gallery/originals/2026-12-14/one-token-to-rule-them-all.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 2432998,
+      "chars": 294,
+      "flags": [],
+      "metadata": {
+        "bytes": 2432998,
+        "filename": "quad-ant-ops.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1086,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "Quad Ant Ops",
+        "width": 1448
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/2026-12-14/quad-ant-ops.png.txt",
+      "sha256": "b8580af83a1711a04aee29af11f73796bd0904f104ad159b443b368d6f71cbc2",
+      "source": "gallery/originals/2026-12-14/quad-ant-ops.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 2903122,
+      "chars": 411,
+      "flags": [],
+      "metadata": {
+        "bytes": 2903122,
+        "filename": "sunsinger-10-of-4.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1086,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "10/4 = Sunsinger",
+        "width": 1448
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/2026-12-14/sunsinger-10-of-4.png.txt",
+      "sha256": "f38b740964221ed5086d818647f12ad26eb5488dc32ad1e39b511d44822d0db1",
+      "source": "gallery/originals/2026-12-14/sunsinger-10-of-4.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 3229031,
+      "chars": 692,
+      "flags": [],
+      "metadata": {
+        "bytes": 3229031,
+        "filename": "uriel-catalina-wine-mixer-archangel.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1086,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "Uriel, the Fucking Catalina Wine Mixer Archangel",
+        "width": 1448
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/2026-12-14/uriel-catalina-wine-mixer-archangel.png.txt",
+      "sha256": "61dcde7e390f4178c0e63c83dd8696483776bbbf419417365a89231d118eb2ad",
+      "source": "gallery/originals/2026-12-14/uriel-catalina-wine-mixer-archangel.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 1492319,
+      "flags": [],
+      "metadata": {
+        "bytes": 1492319,
+        "filename": "uriel-rainbow-dragon-gibbermoji.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1254,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "Uriel Rainbow Dragon Gibbermoji",
+        "width": 1254
+      },
+      "method": "metadata-only",
+      "output": "items/gallery/originals/2026-12-14/uriel-rainbow-dragon-gibbermoji.png.txt",
+      "reason": "no-extractable-text",
+      "sha256": "0a0e70db4a0898ae8a498318ddfd02d6cefcf4bc9c3d9092e52d5bf850b13811",
+      "source": "gallery/originals/2026-12-14/uriel-rainbow-dragon-gibbermoji.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 2168385,
+      "chars": 16471,
+      "flags": [],
+      "metadata": {
+        "bytes": 2168385,
+        "filename": "uriel-rainbow-dragon.gif",
+        "format": "gif",
+        "frames": 48,
+        "height": 440,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".gif",
+        "title": "Uriel, 1/1 Rainbow Dragon: animated loop",
+        "width": 640
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/2026-12-14/uriel-rainbow-dragon.gif.txt",
+      "sha256": "08a8b1d94ac624b891cbb07340b020b69f089e02601f86767afe63ef352e33b8",
+      "source": "gallery/originals/2026-12-14/uriel-rainbow-dragon.gif",
+      "status": "converted"
+    },
+    {
+      "bytes": 4264942,
+      "flags": [],
+      "metadata": {
+        "bytes": 4264942,
+        "filename": "alexandria-flower-princess.png",
+        "format": "png",
+        "frames": 1,
+        "height": 941,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "Flower Princess at the Library of Alexandria",
+        "width": 1672
+      },
+      "method": "metadata-only",
+      "output": "items/gallery/originals/alexandria-flower-princess.png.txt",
+      "reason": "no-extractable-text",
+      "sha256": "51fa9b56be399d4e251f3ed50d54ac9376e6f2e80c754f46a30a8683e95d74fa",
+      "source": "gallery/originals/alexandria-flower-princess.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 2967872,
+      "chars": 3421,
+      "flags": [],
+      "metadata": {
+        "bytes": 2967872,
+        "filename": "emerald-cover.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1024,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "Emerald Crystal cover",
+        "width": 1536
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/emerald-cover.png.txt",
+      "sha256": "bbe5114c8847d71d53c76f3064b5a78dca75235fb98ba7e9c3844211de264c35",
+      "source": "gallery/originals/emerald-cover.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 622993,
+      "chars": 4441,
+      "flags": [],
+      "metadata": {
+        "bytes": 622993,
+        "filename": "emerald-genesis-defender.gif",
+        "format": "gif",
+        "frames": 9,
+        "height": 350,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".gif",
+        "title": "Emerald Genesis Defender Card Animation",
+        "width": 465
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/emerald-genesis-defender.gif.txt",
+      "sha256": "85755a0de9637cfc3ef83b156a3b3881300bbf620aead32a30d7996a879a10a9",
+      "source": "gallery/originals/emerald-genesis-defender.gif",
+      "status": "converted"
+    },
+    {
+      "bytes": 870165,
+      "flags": [],
+      "metadata": {
+        "bytes": 870165,
+        "filename": "emerald-rune-book-awakening.gif",
+        "format": "gif",
+        "frames": 9,
+        "height": 337,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".gif",
+        "title": "Animated Emerald Rune Book Awakening",
+        "width": 504
+      },
+      "method": "metadata-only",
+      "output": "items/gallery/originals/emerald-rune-book-awakening.gif.txt",
+      "reason": "no-extractable-text",
+      "sha256": "64374d10dba7acd356449c45d74fffaa8f0d36741844a9a89bc005ae955d23d2",
+      "source": "gallery/originals/emerald-rune-book-awakening.gif",
+      "status": "converted"
+    },
+    {
+      "bytes": 3248952,
+      "chars": 2192,
+      "flags": [],
+      "metadata": {
+        "bytes": 3248952,
+        "filename": "recursive-zero-day-mythology.png",
+        "format": "png",
+        "frames": 1,
+        "height": 1024,
+        "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+        "suffix": ".png",
+        "title": "Recursive Zero Day: project mythology",
+        "width": 1536
+      },
+      "method": "local-ocr",
+      "output": "items/gallery/originals/recursive-zero-day-mythology.png.txt",
+      "sha256": "0c7a6c2c6db648050ae6508dff80c906924bb25c01ac4ed8f435f645d96176c8",
+      "source": "gallery/originals/recursive-zero-day-mythology.png",
+      "status": "converted"
+    },
+    {
+      "bytes": 767,
+      "chars": 767,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/install.sh.txt",
+      "sha256": "3a5de47ca9fcbaa8f783eb29c916eb1ce52d19cb3f9f36c29a278bf38fa7cf4b",
+      "source": "install.sh",
+      "status": "converted"
+    },
+    {
+      "bytes": 366,
+      "chars": 366,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/launch.sh.txt",
+      "sha256": "79b42ab575b2853eb865635fe9c0032e689638e8854f18b9c9371d63b0050d3f",
+      "source": "launch.sh",
+      "status": "converted"
+    },
+    {
+      "bytes": 1291,
+      "chars": 1270,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/lore/andromeda/URIELS_THRONE_WORLD.md.txt",
+      "sha256": "d133ebc554edd6a741494593fbbcec927e4dc855dad61ffc1e4c2b3c9735aa8b",
+      "source": "lore/andromeda/URIELS_THRONE_WORLD.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 9157,
+      "chars": 9127,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/protocols/ARCHANGEL_PROTOCOL_NETWORK_001.md.txt",
+      "sha256": "f1bc2386371d777ee41336f9ef52c5d632f79895e85915e847bb2c57554e2f74",
+      "source": "protocols/ARCHANGEL_PROTOCOL_NETWORK_001.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 729,
+      "chars": 729,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/pyproject.toml.txt",
+      "sha256": "5d60c6bb5cfec64091b1b9774a79e881fc2ae48e30da7a34bbba7055f335adb5",
+      "source": "pyproject.toml",
+      "status": "converted"
+    },
+    {
+      "bytes": 54,
+      "chars": 54,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/requirements.txt.txt",
+      "sha256": "75ad07138d1213d72fa822fb7cf62ffae8dfb412a2d37ae3f8adcb8d3686468b",
+      "source": "requirements.txt",
+      "status": "converted"
+    },
+    {
+      "bytes": 2415,
+      "chars": 2413,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/research/p-vs-np/README.md.txt",
+      "sha256": "d856f2f6971a07ed9e0b06554ced1956a580505068bd2d8fee1a8ce6bdb8b6ee",
+      "source": "research/p-vs-np/README.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 191,
+      "chars": 191,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/research/p-vs-np/baseline.json.txt",
+      "sha256": "3117adec1acbc8e31538fe603f931af182cdef997316b3c7c0b4ef5863fdd2a7",
+      "source": "research/p-vs-np/baseline.json",
+      "status": "converted"
+    },
+    {
+      "bytes": 2434,
+      "chars": 2432,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/research/p-vs-np/traveler_witness.py.txt",
+      "sha256": "aad7da1ec07ea62ab974e357c09cc7b91a19f771933d0b935510f28b16f8eadd",
+      "source": "research/p-vs-np/traveler_witness.py",
+      "status": "converted"
+    },
+    {
+      "bytes": 3039,
+      "chars": 3037,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/research/proof-of-tolkien/README.md.txt",
+      "sha256": "f76c25a65f17917c86e75d51a9b8734fc3aa5755b856bc9910ee5d529c570793",
+      "source": "research/proof-of-tolkien/README.md",
+      "status": "converted"
+    },
+    {
+      "bytes": 1330,
+      "chars": 1330,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/research/proof-of-tolkien/one-ring-recheck.json.txt",
+      "sha256": "116b52219f165377fd9753112ee323dd35ec7579b95aa168535b666df6c80136",
+      "source": "research/proof-of-tolkien/one-ring-recheck.json",
+      "status": "converted"
+    },
+    {
+      "bytes": 3351,
+      "chars": 3351,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/research/proof-of-tolkien/one_ring_recheck.py.txt",
+      "sha256": "da78f5809e4b82c077229e1e8f1388e2e76cb76dabf3d884475e3febc1d37413",
+      "source": "research/proof-of-tolkien/one_ring_recheck.py",
+      "status": "converted"
+    },
+    {
+      "bytes": 1384,
+      "chars": 1384,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/scripts/security_check.sh.txt",
+      "sha256": "0e983e3663d9ab241ab29ec9dc8736ba627d8bd7b66fa1331ca3da6afe0cf0ff",
+      "source": "scripts/security_check.sh",
+      "status": "converted"
+    },
+    {
+      "bytes": 103,
+      "chars": 103,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/src/emerald_library/__init__.py.txt",
+      "sha256": "0eb1b304296cc300a4c0ea0c752665a583de4c1a9a0fa1d6351a4b9d60b53d1a",
+      "source": "src/emerald_library/__init__.py",
+      "status": "converted"
+    },
+    {
+      "bytes": 2535,
+      "chars": 2533,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/src/emerald_library/__main__.py.txt",
+      "sha256": "2cf861eb124e29a37a7eb4085913d3c54a3781fa18e1f76de454e6eef5ac0031",
+      "source": "src/emerald_library/__main__.py",
+      "status": "converted"
+    },
+    {
+      "bytes": 910,
+      "chars": 910,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/src/emerald_library/catalog.py.txt",
+      "sha256": "c9525156995701ec2c68faeb1e40f30192b027ce272edfc5d6fb8030b651ca30",
+      "source": "src/emerald_library/catalog.py",
+      "status": "converted"
+    },
+    {
+      "bytes": 565,
+      "chars": 565,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/src/emerald_library/paths.py.txt",
+      "sha256": "0dbbe0243836914e5942f102de24b608d5e5d47b94f72b0ee6cfefef4fc2d3f4",
+      "source": "src/emerald_library/paths.py",
+      "status": "converted"
+    },
+    {
+      "bytes": 3376,
+      "chars": 3376,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/src/emerald_library/verify.py.txt",
+      "sha256": "5840e3c6ebfeabeef8d938bcab4e46ff8217631836ee5a6ac3d3df78c1c345af",
+      "source": "src/emerald_library/verify.py",
+      "status": "converted"
+    },
+    {
+      "bytes": 2762,
+      "chars": 2762,
+      "flags": [],
+      "method": "utf-8-copy",
+      "output": "items/tests/test_library.py.txt",
+      "sha256": "2a77db18d5b7e52afd31bfc8e4514c81cfab767524bb34dc1a9f648d12894a8c",
+      "source": "tests/test_library.py",
+      "status": "converted"
+    }
+  ],
+  "library": "The Emerald Crystal / Library of Alexandria",
+  "license": "AGPL-3.0",
+  "ocr": {
+    "available": true,
+    "engine": "tesseract"
+  }
+}

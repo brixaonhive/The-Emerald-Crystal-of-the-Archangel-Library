@@ -159,3 +159,16 @@ SHA-256: `0a0e70db4a0898ae8a498318ddfd02d6cefcf4bc9c3d9092e52d5bf850b13811`
 **Media and archival work:** Axiom Phoenix
 
 *Powered by ANARCHY.*
+
+## Plain-text edition and launcher
+
+A UTF-8 plain-text edition of this public library is in [`plain-text-edition/`](plain-text-edition/README.txt). Original files are preserved. Reproduce the edition with `python3 plain-text-edition/convert.py`.
+
+Install and launch from the repository root:
+
+```sh
+./install.sh
+./launch.sh
+```
+
+Architecture, recovered review-branch files, and dependencies are recorded in [ARCHITECTURE.md](ARCHITECTURE.md), [docs/RECOVERY.md](docs/RECOVERY.md), and [DEPENDENCIES.md](DEPENDENCIES.md).

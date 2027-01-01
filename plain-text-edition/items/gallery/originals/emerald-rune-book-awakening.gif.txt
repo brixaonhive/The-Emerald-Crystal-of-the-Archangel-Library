@@ -1,0 +1,35 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: gallery/originals/emerald-rune-book-awakening.gif
+SHA-256: 64374d10dba7acd356449c45d74fffaa8f0d36741844a9a89bc005ae955d23d2
+CONVERSION: metadata-only
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+FILENAME: emerald-rune-book-awakening.gif
+BYTES: 870165
+SUFFIX: .gif
+FORMAT: gif
+WIDTH: 504
+HEIGHT: 337
+FRAMES: 9
+TITLE: Animated Emerald Rune Book Awakening
+MANIFEST_ID: EMERALD-GALLERY-PHOENIX-001
+
+----- BEGIN CONVERTED CONTENT -----
+No extractable text was recovered by local OCR.
+Description: Animated Emerald Rune Book Awakening
+
+METADATA
+{
+  "bytes": 870165,
+  "filename": "emerald-rune-book-awakening.gif",
+  "format": "gif",
+  "frames": 9,
+  "height": 337,
+  "manifest_id": "EMERALD-GALLERY-PHOENIX-001",
+  "suffix": ".gif",
+  "title": "Animated Emerald Rune Book Awakening",
+  "width": 504
+}
+
+----- END CONVERTED CONTENT -----

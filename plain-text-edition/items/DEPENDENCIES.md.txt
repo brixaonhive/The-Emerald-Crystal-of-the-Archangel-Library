@@ -1,0 +1,49 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: DEPENDENCIES.md
+SHA-256: c9f4f581baf74234d51894e34ae5929f5043ed08f007cfb72aacf06824385d92
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+# Dependencies
+
+## Runtime
+
+| Dependency | Required for | Notes |
+| --- | --- | --- |
+| Python 3.10+ | All library commands | Tested with CPython 3.12 |
+| Python standard library | Gallery hashes, Traveler/Witness, One Ring recheck, catalog | No extra package |
+| `cryptography` | `examples/emerald/emerald_demo.py` | AES-GCM continuity demo |
+
+## Conversion
+
+| Dependency | Required for | Notes |
+| --- | --- | --- |
+| Tesseract OCR (`tesseract-ocr`, English data) | Image and animation text extraction | Local only |
+| FFmpeg / ffprobe | Animation frame extraction, band crops, and image metadata | System package |
+| Poppler `pdftotext` | PDF conversion | Used when PDF items are present |
+
+## Development and CI
+
+| Dependency | Required for |
+| --- | --- |
+| `pytest` | Automated tests |
+| `bandit` | Python security lint |
+| `pip-audit` | Dependency vulnerability audit |
+| `setuptools` / `build` | Package build |
+
+Install everything used by this repository with:
+
+```sh
+./install.sh
+```
+
+System packages on Debian/Ubuntu:
+
+```sh
+sudo apt-get install -y tesseract-ocr tesseract-ocr-eng poppler-utils python3-venv
+```
+
+----- END CONVERTED CONTENT -----

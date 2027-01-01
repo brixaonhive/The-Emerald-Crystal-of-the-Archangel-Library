@@ -1,0 +1,34 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: install.sh
+SHA-256: 3a5de47ca9fcbaa8f783eb29c916eb1ce52d19cb3f9f36c29a278bf38fa7cf4b
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+#!/usr/bin/env bash
+# Reproducible local installation for the Emerald Crystal library.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+cd "$ROOT"
+
+python3 -m venv .venv
+# shellcheck disable=SC1091
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -e ".[convert,dev]"
+
+if ! command -v tesseract >/dev/null 2>&1; then
+  echo "Tesseract is not installed. Image OCR conversion needs the system package tesseract-ocr."
+fi
+if ! command -v pdftotext >/dev/null 2>&1; then
+  echo "pdftotext is not installed. PDF conversion needs poppler-utils."
+fi
+if ! command -v ffmpeg >/dev/null 2>&1; then
+  echo "ffmpeg is not installed. Animation OCR and image metadata need ffmpeg."
+fi
+
+echo "Installation complete. Launch with: ./launch.sh"
+
+----- END CONVERTED CONTENT -----

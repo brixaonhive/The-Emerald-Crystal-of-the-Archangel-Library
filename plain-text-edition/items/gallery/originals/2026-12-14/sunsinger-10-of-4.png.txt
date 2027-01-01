@@ -1,0 +1,37 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: gallery/originals/2026-12-14/sunsinger-10-of-4.png
+SHA-256: f38b740964221ed5086d818647f12ad26eb5488dc32ad1e39b511d44822d0db1
+CONVERSION: local-ocr
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+FILENAME: sunsinger-10-of-4.png
+BYTES: 2903122
+SUFFIX: .png
+FORMAT: png
+WIDTH: 1448
+HEIGHT: 1086
+FRAMES: 1
+TITLE: 10/4 = Sunsinger
+MANIFEST_ID: EMERALD-GALLERY-PHOENIX-001
+
+----- BEGIN CONVERTED CONTENT -----
+_— ae, oe s ‘a i | | ef
+« lo/a= SUNSINGER™
+A | = / a9 wr, | ‘nae 2
+a  .-. (S- aL
+> Te ! pee Li | 4 f i oe tg a rN
+xiN YO) Mf hy ee melee Ay
+CAI BF, Pare OL.
+y Ze 7 oe ’ Vy \s }) « foe . y.
+qy y a, ee. aS A
+SI ee 5b as a 5 [=~ roars a > =
+THE WIPE SCREEN ASKED IF WE WERE SURE.
+
+aa WIPE SCREEN ASKED IF WE WERE SURE.
+
+a a “Z A Gan) See a, Nn AS (aA \ aS
+Sis a, BS See: eS =
+THE WIPE SCREEN ASKED IF WE WERE SURE.
+
+----- END CONVERTED CONTENT -----

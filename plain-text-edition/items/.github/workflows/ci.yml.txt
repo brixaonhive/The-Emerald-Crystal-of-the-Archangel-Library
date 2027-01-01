@@ -1,0 +1,57 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: .github/workflows/ci.yml
+SHA-256: 66309604bbc308df8d5c01f41303f0bc4bac0337d358bb7cbc41b49fc2899e39
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+name: CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  install-build-test-security:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system conversion tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng poppler-utils ffmpeg
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[convert,dev]"
+
+      - name: Build package
+        run: python -m pip install build && python -m build
+
+      - name: Convert plain-text edition
+        run: python plain-text-edition/convert.py
+
+      - name: Run automated tests
+        run: python -m pytest -q
+
+      - name: Verify library receipts
+        run: python -m emerald_library verify
+
+      - name: Run security checks
+        run: bash scripts/security_check.sh
+
+----- END CONVERTED CONTENT -----

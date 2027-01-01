@@ -1,0 +1,41 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: src/emerald_library/catalog.py
+SHA-256: c9525156995701ec2c68faeb1e40f30192b027ce272edfc5d6fb8030b651ca30
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+"""Read the plain-text edition catalog."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from .paths import EDITION_DIR
+
+
+def load_manifest() -> dict:
+    path = EDITION_DIR / "MANIFEST.json"
+    if not path.is_file():
+        raise FileNotFoundError("plain-text edition manifest is missing; run convert.py")
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def catalog_text() -> str:
+    path = EDITION_DIR / "CATALOG.txt"
+    if not path.is_file():
+        raise FileNotFoundError("plain-text edition catalog is missing; run convert.py")
+    return path.read_text(encoding="utf-8")
+
+
+def item_text(source: str) -> str:
+    manifest = load_manifest()
+    for item in manifest.get("items", []):
+        if item.get("source") == source:
+            output = EDITION_DIR / item["output"]
+            return Path(output).read_text(encoding="utf-8")
+    raise KeyError(source)
+
+----- END CONVERTED CONTENT -----

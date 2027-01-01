@@ -1,0 +1,34 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: gallery/VERIFICATION.md
+SHA-256: 70f2f416c2a7a9e6af141d33dddb4bc8a1c7ccbff1bbae5f995d3920dd0a3d4d
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+# Verification
+
+Run from repository root after checkout:
+
+```sh
+sha256sum -c gallery/SHA256SUMS
+python research/p-vs-np/traveler_witness.py | diff -u research/p-vs-np/baseline.json -
+```
+
+- **001:** five archive files byte-compared with their recovered sources; generation-chain evidence remains partial.
+- **002:** Python SHA-256 and an independent `sha256sum` pass verify the manifest checksums.
+- **003:** generation order unknown; no upload timestamp substituted.
+- **004:** new repository-relative README embeds checked locally. The original cover URL was read and matched its published SHA-256.
+- **005:** the two GIFs decode as nine frames each.
+- **006:** five files scoped to the public Emerald cover and founder-authorized artwork; private crystals, prompts and conversation contents excluded.
+- **007:** unresolved categories listed in MISSING_ARTIFACTS.md.
+- **008:** byte-identical aliases retained in the manifest; no visual deduplication.
+- **009:** verify on a fresh checkout; local checkout reproduction does not prove remote availability.
+- **010:** partial; available sources do not establish a complete gallery.
+
+## December 14 additions
+
+The first-batch counts above apply to its original scope. The extended manifest contains 15 originals, one marked sticker export and two earlier duplicate source aliases. December 14 output order is best-evidenced. The new Rainbow Dragon GIF has 48 frames and loops. All new files are covered by SHA256SUMS.
+
+----- END CONVERTED CONTENT -----

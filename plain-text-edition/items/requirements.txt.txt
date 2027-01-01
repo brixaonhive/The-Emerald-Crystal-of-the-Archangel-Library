@@ -1,0 +1,15 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: requirements.txt
+SHA-256: 75ad07138d1213d72fa822fb7cf62ffae8dfb412a2d37ae3f8adcb8d3686468b
+CONVERSION: utf-8-copy
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+
+----- BEGIN CONVERTED CONTENT -----
+cryptography>=41
+pytest>=8
+bandit>=1.7
+pip-audit>=2.7
+
+----- END CONVERTED CONTENT -----

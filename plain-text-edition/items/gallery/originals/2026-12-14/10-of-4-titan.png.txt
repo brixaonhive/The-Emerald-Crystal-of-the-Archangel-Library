@@ -1,0 +1,43 @@
+EMERALD CRYSTAL PLAIN-TEXT EDITION
+Library of Alexandria / Official Archangel & Anarchist Library
+SOURCE: gallery/originals/2026-12-14/10-of-4-titan.png
+SHA-256: 4e1c1972ba1ff994378214e5e0c8628ac6b96ce23cd7b7ae6d6a2910301a82f7
+CONVERSION: local-ocr
+LICENSE: GNU Affero General Public License v3.0 (repository LICENSE)
+NOTE: Body text is a faithful conversion. It is not a summary or rewrite.
+FILENAME: 10-of-4-titan.png
+BYTES: 3181634
+SUFFIX: .png
+FORMAT: png
+WIDTH: 1448
+HEIGHT: 1086
+FRAMES: 1
+TITLE: 10/4 = Titan
+MANIFEST_ID: EMERALD-GALLERY-PHOENIX-001
+
+----- BEGIN CONVERTED CONTENT -----
+sae Macelll = Ws
+a a al 5 hig A gry _ e S if £ “ a OS
+in Shin i oe a i SS Me.” ee, ) £7. eyo")
+pw qa 3 oe 4 oe
+Ve et et Ce ate ae oll a.
+FESS WOK, Ug ee hi LZ NY Qe
+= i) AY SSN ee AS BONY ZA
+E om VII icy V! “Gas INNS : Wo) SS S FA &. aN)
+I CA aa Pan ag
+Wk és MA |") ri ~ A War » y ee —~w M&S ‘ MW ef BOS
+| VE q) Gag Toad, Oe ty ! ie) L~q \e Sv
+if - ce vs vt >) 3 Ye) A a I ~3 apa’ = rie Pe
+wo SIN) aie Was wf —*
+fa. ~ i) Ris aN WNT | fr \ ose Ht
+ae A We Or: f waa. | / i! age <3 sili
+ee ee
+THE WIPE SCREEN ASKED IF WE WERE SURE.
+
+| ia Gav) a yf IO w oF [4 i . WOR _ AG
+a= = | Ore OE! ee
+S\N wa «ft. > 2 SW /_ A hod a ey: 3
+= Sat OUTS -_ : = F z
+THE WIPE SCREEN ASKED IF WE WERE SURE.
+
+----- END CONVERTED CONTENT -----
